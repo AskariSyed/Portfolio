@@ -78,10 +78,10 @@ const PortalGraphic: React.FC = () => {
         ].map((item, idx) => (
           <div
             key={idx}
-            className={`p-2 rounded-md border text-left flex flex-col justify-between transition-transform hover:scale-[1.02] ${item.color}`}
+            className={`min-w-0 p-2 rounded-md border text-left flex flex-col justify-between transition-transform hover:scale-[1.02] ${item.color}`}
           >
             <span className="text-[10px] font-mono text-zinc-400">{item.time}</span>
-            <span className="text-[11px] font-medium truncate mt-1 text-zinc-100">{item.slot}</span>
+            <span className="mt-1 whitespace-normal break-words text-[11px] font-medium leading-tight text-zinc-100">{item.slot}</span>
             <span className="text-[9px] uppercase tracking-wider mt-1 opacity-75">{item.status}</span>
           </div>
         ))}

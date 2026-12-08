@@ -136,7 +136,7 @@ All projects below are interactively demoed with live architectural schematics o
 - **Engineered Solution**: Built a production ASP.NET Core Web API backend with atomic database transactions and a custom greedy matching algorithm to dynamically schedule candidates with recruiters without slot collisions.
 - **Outcome**: Deployed live for COMSATS University Islamabad to run physical on-campus events with **0 slot collisions**.
 - **Tech Stack**: `ASP.NET Web API`, `C#`, `.NET`, `SQL Server`, `Greedy Algorithms`, `Tailwind CSS`
-- **Source Code**: [github.com/AskariSyed/HireBridge](https://github.com/AskariSyed/HireBridge)
+- **Live Portal**: [comsats.jfair.tech](https://comsats.jfair.tech)
 
 ### 2. Topaz Executive: Business Simulation Platform
 *Browser-Native Strategic Business Simulation Engine with Deterministic Quarterly Modeling*

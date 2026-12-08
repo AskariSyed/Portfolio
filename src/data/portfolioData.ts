@@ -123,7 +123,7 @@ export const portfolioData: PortfolioData = {
       ],
       technicalRelevance:
         "Strengthens my systems engineering foundation through practical exposure to fibre-optic networks, broadband technologies, network troubleshooting, and telecommunications infrastructure while supporting my long-term interest in network and systems engineering.",
-      logo: "/nayatel-logo.webp",
+      logo: "/nayatel.png",
       skills: ["GPON", "VLAN", "PPPoE", "IPTV", "CATV", "POTS", "NWatch", "Network Troubleshooting"],
     },
     {
@@ -171,8 +171,8 @@ export const portfolioData: PortfolioData = {
       category: "fullstack",
       badge: "Live in production",
       link: {
-        url: "https://github.com/AskariSyed/HireBridge",
-        label: "Source code",
+        url: "https://comsats.jfair.tech",
+        label: "Live portal",
       },
       accentGradient: "from-blue-600/30 via-indigo-600/20 to-zinc-900/50",
       wireframeType: "portal",
