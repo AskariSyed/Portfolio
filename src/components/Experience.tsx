@@ -23,7 +23,7 @@ export const Experience: React.FC = () => {
         badge={
           <div className="flex items-center gap-2 text-xs font-mono px-3 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-600 dark:text-blue-400">
             <Briefcase className="w-3.5 h-3.5" />
-            <span>2 Positions · Engineering &amp; SQA</span>
+            <span>3 Positions · Network, Engineering &amp; SQA</span>
           </div>
         }
       />
@@ -124,6 +124,17 @@ export const Experience: React.FC = () => {
                   ))}
                 </ul>
               </div>
+
+              {exp.technicalRelevance && (
+                <div className="mt-6 rounded-xl border border-blue-500/15 bg-blue-500/[0.04] px-4 py-3.5">
+                  <p className="text-xs font-mono uppercase tracking-wide text-blue-600 dark:text-blue-400 mb-1.5">
+                    Technical Relevance
+                  </p>
+                  <p className="text-sm text-zinc-600 dark:text-zinc-300/90 leading-relaxed">
+                    {exp.technicalRelevance}
+                  </p>
+                </div>
+              )}
 
               {/* Technologies / Skills used */}
               {exp.skills && exp.skills.length > 0 && (

@@ -36,6 +36,7 @@ export interface ExperienceItem {
   location: string;
   period: string;
   bullets: string[];
+  technicalRelevance?: string;
   link?: string;
   logo?: string;
   skills?: string[];
@@ -107,6 +108,24 @@ export const portfolioData: PortfolioData = {
   ],
 
   experiences: [
+    {
+      id: "nayatel-network-support-engineer",
+      role: "Network Support Engineer",
+      company: "Nayatel (Pvt.) Ltd.",
+      location: "Islamabad, Pakistan",
+      period: "Nov 2026 – Present",
+      badge: "Current Role",
+      bullets: [
+        "Provide technical support for broadband connectivity and telecommunications services.",
+        "Troubleshoot GPON fibre-optic connections, VLAN and PPPoE configurations, and related network faults.",
+        "Support IPTV, CATV, POTS, NWatch, and other services while helping maintain service reliability.",
+        "Build practical knowledge of fibre-optic infrastructure, access networks, and telecommunications operations through ongoing technical training.",
+      ],
+      technicalRelevance:
+        "Strengthens my systems engineering foundation through practical exposure to fibre-optic networks, broadband technologies, network troubleshooting, and telecommunications infrastructure while supporting my long-term interest in network and systems engineering.",
+      logo: "/nayatel-logo.webp",
+      skills: ["GPON", "VLAN", "PPPoE", "IPTV", "CATV", "POTS", "NWatch", "Network Troubleshooting"],
+    },
     {
       id: "pta-ict-intern",
       role: "Information and Communication Technology Intern",
